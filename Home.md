@@ -26,3 +26,5 @@ CALL  0x42  RET   0x43  IFGT  0x44  IFGE  0x45
 IFEQ  0x46  NEW   0x50  SET   0x51  GET   0x52
 IOUT  0xfe  SOUT  0xff
 ```
+## Links
+https://magazine.rubyist.net/articles/0006/0006-YarvManiacs.html
