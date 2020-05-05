@@ -1,5 +1,12 @@
 ## 命令
-
+32 bitを上位から順に8 bitずつopcode, operand0, operand1, operand2として扱う
+```cpp
+/* C++  */ struct { uint8_t, int8_t, int8_t, int8_t };
+```
+```Rust
+/* Rust */ (u8, i8, i8, i8)
+```
+上のように**byteごとに分割して宣言することでエンディアンの違いを吸収できる**(はずである)。
 ## 整数
 特記事項はない
 clang++と同様の扱いである
