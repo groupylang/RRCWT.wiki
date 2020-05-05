@@ -2,7 +2,7 @@ Welcome to the RRCWT wiki!
 last updated: 2020/05/05
 
 ## Summary
-↓ Maybe this information is old and some pieces of it are different from the latest one.
+↓ Maybe this information is old and some pieces of it are different from the latest one.  
 [RCWT](https://hackmd.io/@skyrabbit/Sk0ZiwzmI), which is a toy Virtual Machine for a language processor, is
 
 - Register Machine
