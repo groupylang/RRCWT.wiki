@@ -20,6 +20,6 @@ RCWT means _**R**_esister Machine , _**C**_ISC, _**W**_ord Code, _**T**_hree-Add
 - [Interface](/groupylang/RRCWT/wiki/Interface)
 - [Memory Representation](/groupylang/RRCWT/wiki/Memory-Representation)
 - [Memory Structure](/groupylang/RRCWT/wiki/Memory-Structure)
+- [Thread](/groupylang/RRCWT/wiki/Thread)
 - [命令マニュアル](https://hackmd.io/bZlky0P8S-qGZepbBsjCAg)
-- [スレッド](https://hackmd.io/rTtQdH9WRR6MSfmSCKG7DQ)
 - [`.wc`ファイル](https://hackmd.io/PBjsMssoRDqjeURBj7cscg)
