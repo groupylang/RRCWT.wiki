@@ -1,0 +1,24 @@
+## RCWT Wiki
+last updated: 2020/05/05
+
+## Summary
+RCWT, which is a toy Virtual Machine for a language processor, is
+
+- Register Machine
+- CISC
+
+Its instructions are basically
+
+- 32 bit
+- Three-address code
+
+RCWT means _**R**_esister Machine , _**C**_ISC, _**W**_ord Code, _**T**_hree-Address Code. 
+## How to use
+### Requirements
+## Links
+- [仮想マシンとは](https://hackmd.io/PMpvBefCR7i7ouZqDghkag?both)
+- [メモリ構成](https://hackmd.io/VPZGE1HZQYuLn7HUAvNaCw)
+- [メモリ表現](https://hackmd.io/jEzcf0ofTDSo7-EbFpHm5Q)
+- [命令マニュアル](https://hackmd.io/bZlky0P8S-qGZepbBsjCAg)
+- [スレッド](https://hackmd.io/rTtQdH9WRR6MSfmSCKG7DQ)
+- [`.wc`ファイル](https://hackmd.io/PBjsMssoRDqjeURBj7cscg)
