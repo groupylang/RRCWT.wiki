@@ -18,8 +18,8 @@ RCWT means _**R**_esister Machine , _**C**_ISC, _**W**_ord Code, _**T**_hree-Add
 ## Links
 - [仮想マシンとは](https://hackmd.io/PMpvBefCR7i7ouZqDghkag?both)
 - [Interface](/groupylang/RRCWT/wiki/Interface)
-- [メモリ構成](https://hackmd.io/VPZGE1HZQYuLn7HUAvNaCw)
-- [メモリ表現](https://hackmd.io/jEzcf0ofTDSo7-EbFpHm5Q)
+- [Memory Representation](/groupylang/RRCWT/wiki/Memory-Representation)
+- [Memory Structure](/groupylang/RRCWT/wiki/Memory-Structure)
 - [命令マニュアル](https://hackmd.io/bZlky0P8S-qGZepbBsjCAg)
 - [スレッド](https://hackmd.io/rTtQdH9WRR6MSfmSCKG7DQ)
 - [`.wc`ファイル](https://hackmd.io/PBjsMssoRDqjeURBj7cscg)
