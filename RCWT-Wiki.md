@@ -21,5 +21,7 @@ RCWT means _**R**_esister Machine , _**C**_ISC, _**W**_ord Code, _**T**_hree-Add
 - [Memory Representation](/groupylang/RRCWT/wiki/Memory-Representation)
 - [Memory Structure](/groupylang/RRCWT/wiki/Memory-Structure)
 - [Thread](/groupylang/RRCWT/wiki/Thread)
+- [vm_execute](/groupylang/RRCWT/wiki/vm_execute)
+- [JIT(Just-In-Time)-Compile](/groupylang/RRCWT/wiki/JIT(Just-In-Time)-Compile)
 - [命令マニュアル](https://hackmd.io/bZlky0P8S-qGZepbBsjCAg)
 - [`.wc`ファイル](https://hackmd.io/PBjsMssoRDqjeURBj7cscg)
