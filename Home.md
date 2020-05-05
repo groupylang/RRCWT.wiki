@@ -1,18 +1,28 @@
-Welcome to the RRCWT wiki!
+Welcome to the RRCWT wiki!  
+last updated: 2020/05/05
 
-# RCWT
-[RCWT](https://hackmd.io/@skyrabbit/Sk0ZiwzmI)はskyrabbitとdolceが作成した仮想マシンである。上のリンクと最新の情報ではいくつか異なる点があるので注意してほしい。
-## メモリ
-- テキスト: 命令列
-- データ: 静的データ領域
-- レジスタ
-- スタック: 関数呼び出しに関するデータ領域
-- ヒープ: 動的データ領域
-- スタックポインタ: スタックの先頭
-- ベースポインタ: 引数とローカル変数の先頭
-## スレッド
-- メイン
-- JIT
-- デバッグ
-## 参考資料
-https://magazine.rubyist.net/articles/0006/0006-YarvManiacs.html
+## Summary
+RCWT, which is a toy Virtual Machine for a language processor, is
+
+- Register Machine
+- CISC
+
+Its instructions are basically
+
+- 32 bit
+- Three-address code
+
+RCWT means _**R**_esister Machine , _**C**_ISC, _**W**_ord Code, _**T**_hree-Address Code. 
+## How to use
+### Requirements
+## Links
+- [仮想マシンとは](https://hackmd.io/PMpvBefCR7i7ouZqDghkag?both)
+- [Interface](/groupylang/RRCWT/wiki/Interface)
+- [Memory Representation](/groupylang/RRCWT/wiki/Memory-Representation)
+- [Memory Structure](/groupylang/RRCWT/wiki/Memory-Structure)
+- [Thread](/groupylang/RRCWT/wiki/Thread)
+- [vm_execute](/groupylang/RRCWT/wiki/vm_execute)
+- [JIT(Just-In-Time)-Compile](/groupylang/RRCWT/wiki/JIT(Just-In-Time)-Compile)
+- [命令マニュアル](https://hackmd.io/bZlky0P8S-qGZepbBsjCAg)
+- [`.wc`ファイル](https://hackmd.io/PBjsMssoRDqjeURBj7cscg)
+- [Yarv](https://magazine.rubyist.net/articles/0006/0006-YarvManiacs.html)
