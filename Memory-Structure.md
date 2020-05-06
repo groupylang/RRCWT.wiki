@@ -17,3 +17,7 @@
 を持つ
 # vRegister
 上で説明したレジスタはvirtual register(vRegister)であり、native register(nRegister)に割り当てられているわけではない。が、**アドレスは固定なのでキャッシュ上にある**(可能性が高い)と思う。vStackやvHeapはC++のstd::vectorを利用しているので要素が増えて容量を超えた時、メモリの再確保が起きうる。**アドレスは不定なのでキャッシュ上にない***(可能性が高い)と思う。ゆえにvRegisterは一般にvStackやvHeapより高速にアクセスできる(はずである)。ただし、vRegisterが大きいとき一部がキャッシュ上にないことはありうるし、逆にvStackやvHeapが小さい時全部がキャッシュ上にあることもありうる。
+### Segment Register(?)
+1から順に位として使う(?)
+### Pointer Table(?)
+### Jump Table(?)
