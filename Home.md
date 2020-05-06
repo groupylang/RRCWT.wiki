@@ -1,5 +1,5 @@
 Welcome to the RRCWT wiki!  
-last updated: 2020/05/05
+last updated: 2020/05/06
 
 ## Summary
 ↓ Maybe this information is old and some pieces of it are different from the latest one.  
