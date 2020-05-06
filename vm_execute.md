@@ -9,3 +9,4 @@
 1. stop debug thread
 # Techniques
 ## direct threading
+Interpreter Loop
